@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Medo Presente
+</title>
+<meta charset="utf-8">
+<style>
+body
+{
+	font: 10pt Cousine, monospace;
+	margin: 2em;
+}
+
+h1
+{
+	font-size: 14pt;
+	text-align: center;
+	margin-bottom: 2em;
+}
+
+tw-storydata
+{
+	display: block !important;
+}
+
+tw-passagedata
+{
+	display: block !important;
+	line-height: 200%;
+	margin-bottom: 2em;
+	white-space: pre-wrap;
+}
+
+tw-passagedata + tw-passagedata
+{
+	border-top: 1pt dashed black;
+	padding-top: 2em;
+}
+
+tw-passagedata:before
+{
+	content: attr(name);
+	display: block;
+	font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Medo Presente
+</h1>
+<tw-storydata name="Medo Presente" startnode="5" creator="Twine" creator-version="2.12.0" format="SugarCube" format-version="2.37.3" ifid="17C35AA8-754C-40DD-BC34-90E5435255C3" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">/* Isso muda a cor de fundo apenas nas passagens com a tag "ansiedade" */
+body[data-tags~="ansiedade"] {
+    background-color: #4a0000;
+    transition: background-color 2s ease-in-out;
+}
+
+/* Isso faz um efeito de pulsação leve na tela para simular batimentos */
+body[data-tags~="ansiedade"] #ui-bar {
+    background-color: #2b0000;
+}
+
+/* Cor de fundo para momentos de tristeza/empatia */
+body[data-tags~="empatia"] {
+    background-color: #001f3f;
+    transition: background-color 2s ease-in-out;
+}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="ansiedade" color="blue"></tw-tag><tw-tag name="empatia" color="red"></tw-tag><tw-passagedata pid="1" name="A Escuridão Adiante" tags="" position="800,625" size="100,100">Você cerra os punhos, ignora o instinto e continua marchando para frente, mantendo os olhos cravados no vazio. 
+
+&lt;&lt;set $medo += 10&gt;&gt;
+
+A esfera de luz zombe uma última vez nas suas costas antes de se apagar completamente, engolida pela névoa. A água sob seus pés parece congelar de imediato. A ausência daquela luz deixa o ambiente insuportavelmente opressivo. 
+
+Você escolheu a segurança de não sentir, mas o preço foi um vazio ainda mais pesado e gélido. A névoa à frente começa a se agrupar, tomando a forma de um paredão colossal.
+
+[[Tentar tocar o paredão de névoa|O Paredao]]</tw-passagedata><tw-passagedata pid="2" name="A Floresta Ancestral" tags="" position="650,1000" size="100,100">Ao descer a trilha e adentrar a mata, o silêncio é ainda mais opressivo. De repente, entre as enormes raízes de um carvalho morto, algo se move.
+
+Parece um lobo, mas sua pelagem é feita de cinzas e fumaça escura. Os olhos da criatura são órbitas perfeitamente vazias. O mais assustador é que a fera não rosna de raiva, nem demonstra instinto de sobrevivência. Ela simplesmente avança em sua direção de forma fria, calculista e mecânica — uma casca vazia movida apenas pela necessidade de apagar qualquer faísca de vida que encontre.
+
+Você não tem para onde fugir. Perto do seu pé, há um pedaço afiado de escombro de uma das ruínas medievais. É hora de lutar.
+
+[[Pegar a pedra afiada e atacar|Ataque Turno 1]]</tw-passagedata><tw-passagedata pid="3" name="A Luz Dourada" tags="empatia" position="650,625" size="100,100">Você estende a mão hesitante. Assim que seus dedos tocam a esfera, ela não queima. Em vez disso, ela se desfaz em uma poeira dourada que é imediatamente absorvida pela sua pele.
+
+&lt;&lt;set $empatia += 10&gt;&gt;
+
+De repente, uma imagem vívida invade sua mente. Não é uma lembrança sua. Você vê duas mãos gastas e trêmulas segurando um pedaço de tecido rasgado. Uma sensação de perda imensurável toma conta de você. 
+
+Uma gota quente escorre pelo seu próprio rosto, caindo na água fria aos seus pés. Seu peito dói, mas não como no ataque de ansiedade de antes. É uma dor macia, um luto por algo que você nem sabe o que é. 
+
+*Por que estou chorando por uma dor que não me pertence?*
+
+[[Olhar para as próprias mãos, tentando entender|As Maos]]</tw-passagedata><tw-passagedata pid="4" name="A Reflexao" tags="" position="725,375" size="100,100">Você sussurra para a água: &quot;$nome&quot;.
+
+A voz difusa retorna, parecendo agora um pouco mais distante, quase melancólica:
+*&quot;$nome... Um rótulo. Uma âncora frágil para um ser incompleto. O som de um nome não preenche o vazio do sentir, $nome. Mas... é um começo.&quot;*
+
+O silêncio retorna, mais pesado do que antes. Ninguém te diz o que fazer. O mundo ao seu redor aguarda a sua decisão. 
+
+O que você faz?
+
+[[Olhar em volta|Olhar em Volta]]
+[[Ficar parado, esperando algo acontecer|Ficar Parado]]
+[[Caminhar em direção aos pilares na névoa|O Caminho dos Pilares]]</tw-passagedata><tw-passagedata pid="5" name="A Reflexão" tags="" position="725,250" size="100,100">A visão começa de cima. Um corpo deitado em uma vastidão incalculável.
+
+Você é esse corpo. Você acorda sentindo um frescor gelado no rosto. Está deitado de costas em uma espécie de sala ou dimensão infinita, coberta por um espelho d&#39;água raso — com profundidade suficiente apenas para molhar sua pele.
+
+O silêncio absoluto é quebrado por uma voz difusa. Não dá para saber se vem de algum alto-falante oculto na neblina ou se ecoa de dentro da sua própria mente:
+&quot;Restabelecimento dos fluxos vitais concluído. Consciência primária emergindo.&quot;
+
+Você se senta, confuso, a água respingando ao seu redor. Não há paredes. Apenas a água sob você, uma névoa densa limitando a visão ao fundo, e uma sequência de pilares colossais de pedra escura que parecem insinuar um caminho à frente.
+
+Ainda atordoado, você se apoia nos joelhos. Você encara a superfície imóvel da água e vê o próprio reflexo. A mente está nebulosa, lutando para agarrar a primeira e mais básica das memórias.
+
+Uma pergunta ecoa no silêncio: Quem é você?
+
+&lt;&lt;textbox&quot;$nome&quot; &quot;&quot;&gt;&gt;
+
+[[Responder|A Reflexao]]</tw-passagedata><tw-passagedata pid="6" name="A Saida da Caverna" tags="" position="650,875" size="100,100">Você caminha até a saída do túnel. A luz do sol fere seus olhos por um instante, obrigando você a erguer o braço. Quando a visão se ajusta, a paisagem rouba o fôlego.
+
+Você está na encosta de uma montanha elevada, olhando para um vale imenso. Uma floresta vasta e ancestral se estende até o horizonte. Pontilhando o mar de árvores, você vê ruínas imponentes de pedra clara, tomadas por musgo e raízes, lembrando castelos e arcos de uma era medieval majestosa, porém esquecida.
+
+Mas ao olhar com mais atenção, você nota o que há de errado. 
+O ar é puro, mas as folhas das árvores são de um verde desbotado, quase cinza. O vento sopra forte, mas não traz o cheiro de pólen, nem o canto de pássaros. O mundo parece... dormente. Como se uma névoa invisível tivesse drenado toda a paixão, a alegria e a vida pulsante deste lugar.
+
+[[Descer a trilha em direção à floresta|A Floresta Ancestral]]</tw-passagedata><tw-passagedata pid="7" name="A Trilha da Aldeia" tags="" position="462.5,1375" size="100,100"></tw-passagedata><tw-passagedata pid="8" name="Acao Atacar" tags="" position="725,1400" size="100,100">&lt;&lt;set $dano_jogador to random(8, 15)&gt;&gt;
+&lt;&lt;set $dano_inimigo to random(4, 10)&gt;&gt;
+
+&lt;&lt;set $hp_inimigo -= $dano_jogador&gt;&gt;
+&lt;&lt;set $hp -= $dano_inimigo&gt;&gt;
+
+Você avança com determinação e golpeia a criatura com a rocha, infligindo **$dano_jogador** de dano!
+
+O lobo responde imediatamente com uma patada de fumaça densa, tirando **$dano_inimigo** do seu HP.
+
+[[Continuar|Luta Lobo]]</tw-passagedata><tw-passagedata pid="9" name="Acao Esquivar" tags="" position="850,1375" size="100,100">&lt;&lt;set $sucesso to random(1, 2)&gt;&gt;
+
+&lt;&lt;if $sucesso eq 1&gt;&gt;
+    &lt;&lt;set $dano_jogador to random(12, 18)&gt;&gt;
+    &lt;&lt;set $hp_inimigo -= $dano_jogador&gt;&gt;
+    Você usa o sobressalto do seu **Medo** para ler o movimento do lobo, esquiva do bote e contra-ataca pelas costas, causando **$dano_jogador** de dano crítico!
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;set $dano_inimigo to random(8, 14)&gt;&gt;
+    &lt;&lt;set $hp -= $dano_inimigo&gt;&gt;
+    Você tenta se esquivar, mas hesita por um fração de segundo. O lobo te atinge em cheio, tirando **$dano_inimigo** do seu HP!
+&lt;&lt;/if&gt;&gt;
+
+[[Continuar|Luta Lobo]]</tw-passagedata><tw-passagedata pid="10" name="As Maos" tags="" position="650,750" size="100,100">Você foca nas suas próprias mãos molhadas. A lágrima que caiu na água cria uma ondulação que não para de crescer. O chão líquido começa a tremer.
+
+A água sob seus pés subitamente cede, como se um tampão tivesse sido tirado. Você cai no escuro.
+A queda termina de forma abrupta. Você rola sobre um chão de terra batida e pedras úmidas.
+
+[[Levantar e caminhar na direção de uma luz adiante|A Saida da Caverna]]</tw-passagedata><tw-passagedata pid="11" name="Ataque Turno 1" tags="" position="650,1125" size="100,100">Você se abaixa rapidamente e segura um pedaço afiado de rocha clara das ruínas. A textura é fria, mas firme nas suas mãos. 
+
+O lobo de fumaça avança em um salto silencioso, direto na sua direção!
+
+&lt;&lt;set $hp_inimigo to 30&gt;&gt;
+[[Enfrentar a criatura|Luta Lobo]]</tw-passagedata><tw-passagedata pid="12" name="Ficar Parado" tags="ansiedade" position="600,500" size="100,100">Você decide não se mover. A inércia parece a escolha mais segura. 
+
+Porém, o mundo reage à sua hesitação. A água ao redor dos seus calcanhares começa a esfriar rapidamente. Um som grave e distorcido ressoa debaixo da superfície, vibrando pelas solas dos seus pés.
+
+&lt;&lt;set $ansiedade += 10&gt;&gt;
+&lt;&lt;set $medo += 10&gt;&gt;
+
+Seu peito aperta. O ar parece fugir dos seus pulmões e a visão periférica escurece. O ambiente inteiro pulsa em um tom avermelhado opressivo. 
+
+*O que é isso? Por que seu corpo quer fugir se você nem sabe do que está fugindo? Ficar parado não é mais uma opção.*
+
+[[Correr cegamente para os pilares|O Caminho dos Pilares]]</tw-passagedata><tw-passagedata pid="13" name="Luta Lobo" tags="" position="650,1250" size="100,100">&lt;&lt;if $hp_inimigo &lt;= 0&gt;&gt;
+A criatura desmorona sob seus golpes, transformando-se em uma poeira cinza inerte que o vento carrega. O silêncio retorna à floresta.
+
+Você sobreviveu. O seu peito arfa e uma nova sensação morna percorre suas veias: **A Alívio do Triunfo**.
+
+[[Seguir a trilha em direção à aldeia|A Trilha da Aldeia]]
+
+&lt;&lt;elseif $hp &lt;= 0&gt;&gt;
+O golpe da criatura derruba você na terra fria. A névoa cinzenta envolve sua visão enquanto suas forças se esvaem.
+
+*Sua jornada termina na apatia...*
+
+[[Tentar Novamente|Start]]
+
+&lt;&lt;else&gt;&gt;
+**Seu HP:** $hp / 100
+**HP do Lobo de Cinzas:** $hp_inimigo / 30
+
+O lobo de cinzas rosnar sem som, circulando ao seu redor à procura de uma brecha.
+
+[[Golpear com a pedra afiada|Acao Atacar]]
+[[Recuar e focar no medo para se esquivar|Acao Esquivar]]
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="14" name="O Caminho dos Pilares" tags="" position="725,500" size="100,100">Você caminha em direção aos colossais pilares de pedra escura. A cada passo, a água fica levemente mais funda, chegando agora aos seus tornozelos. 
+
+&lt;&lt;if $ansiedade &gt; 0&gt;&gt;
+O seu peito ainda ecoa a batida acelerada de antes. Aquele tom vermelho sumiu, mas a sensação de que algo invisível te espreita ainda formiga na sua pele. 
+&lt;&lt;else&gt;&gt;
+O silêncio continua absoluto, apenas quebrado pelo som da água espirrando sob seus pés.
+&lt;&lt;/if&gt;&gt;
+
+Ao se aproximar, você percebe que os pilares não são lisos. Na altura dos seus olhos, a pedra guarda marcas de rostos, mas gastos, como se mãos tivessem passado por ali tantas vezes que as expressões se desfizeram. Você não sabe dizer se eram de riso ou de choro. Alguma coisa em você também não sabe.
+
+Entre dois pilares à sua direita, algo quebra a palidez da névoa: uma pequena esfera de luz dourada flutua bem rente à água. Ela emite um zumbido suave, quase como um choro baixinho, e pulsa em um ritmo lento. 
+
+Ao olhar para a luz, uma nova sensação surge. Diferente do vazio, diferente do medo. É um puxão invisível, uma vontade irracional de se aproximar e entender o que é aquilo.
+
+O que você faz?
+
+[[Aproximar-se e tocar a luz|A Luz Dourada]]
+[[Ignorar o instinto e continuar caminhando reto|A Escuridão Adiante]]</tw-passagedata><tw-passagedata pid="15" name="O Paredao" tags="" position="800,750" size="100,100">Você encosta as mãos na névoa espessa. Ela é gelada, mas aos poucos começa a ficar sólida sob seus dedos. Áspera e úmida como rocha crua.
+
+A neblina se dissipa bruscamente. O som da água desaparece. Você percebe que está tateando a parede de pedra de um túnel escuro e natural.
+
+[[Seguir em direção a uma fresta de luz adiante|A Saida da Caverna]]</tw-passagedata><tw-passagedata pid="16" name="Olhar em Volta" tags="" position="475,500" size="100,100">Você força a vista contra a névoa pálida. O espelho d&#39;água sob seus pés reflete um céu sem estrelas e sem sol. 
+
+À sua frente, gigantescos pilares de pedra escura se erguem da água e somem na neblina lá no alto. Eles formam uma espécie de corredor natural. Atrás de você, não há nada além de neblina espessa. Parece que o único caminho real é para frente.
+
+[[Voltar|A Reflexao]]</tw-passagedata><tw-passagedata pid="17" name="Passagem sem Título" tags="" position="1400,550" size="100,100"></tw-passagedata><tw-passagedata pid="18" name="Start" tags="" position="587.5,1375" size="100,100"></tw-passagedata><tw-passagedata pid="19" name="StoryInit" tags="" position="1400,175" size="100,100">&lt;&lt;set $ansiedade to 0&gt;&gt;
+&lt;&lt;set $empatia to 0&gt;&gt;
+&lt;&lt;set $medo to 0&gt;&gt;
+&lt;&lt;set $nome to &quot;&quot;&gt;&gt;
+&lt;&lt;set $hp to 100&gt;&gt;
+&lt;&lt;set $hp_inimigo to 30&gt;&gt;</tw-passagedata></tw-storydata>
+
+
+</body>
+</html>
